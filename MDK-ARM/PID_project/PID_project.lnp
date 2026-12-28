@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"pid_project\startup_stm32f103xb.o"
+"pid_project\main.o"
+"pid_project\gpio.o"
+"pid_project\i2c.o"
+"pid_project\usart.o"
+"pid_project\stm32f1xx_it.o"
+"pid_project\stm32f1xx_hal_msp.o"
+"pid_project\app.o"
+"pid_project\stm32f1xx_hal_gpio_ex.o"
+"pid_project\stm32f1xx_hal_i2c.o"
+"pid_project\stm32f1xx_hal.o"
+"pid_project\stm32f1xx_hal_rcc.o"
+"pid_project\stm32f1xx_hal_rcc_ex.o"
+"pid_project\stm32f1xx_hal_gpio.o"
+"pid_project\stm32f1xx_hal_dma.o"
+"pid_project\stm32f1xx_hal_cortex.o"
+"pid_project\stm32f1xx_hal_pwr.o"
+"pid_project\stm32f1xx_hal_flash.o"
+"pid_project\stm32f1xx_hal_flash_ex.o"
+"pid_project\stm32f1xx_hal_exti.o"
+"pid_project\stm32f1xx_hal_uart.o"
+"pid_project\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "PID_project\PID_project.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "PID_project.map" -o PID_project\PID_project.axf
